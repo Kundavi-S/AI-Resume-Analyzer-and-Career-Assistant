@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Python Developer",
+    "skills": ["Python", "OOP", "SQL", "APIs"]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "skills": ["Python", "Pandas", "NumPy", "Scikit-learn"]
+  },
+  {
+    "title": "Data Analyst",
+    "skills": ["Python", "SQL", "Excel", "Power BI"]
+  },
+  {
+    "title": "Generative AI Developer",
+    "skills": ["Python", "LangChain", "RAG", "LLM APIs"]
+  }
+]
